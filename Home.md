@@ -2,9 +2,7 @@ Welcome to the PiRATE wiki!
 
 ![](http://www.seanoe.org/data/00406/51795/thumbnail.gif)
 
-PiRATE (a Pipeline to Retrieve and Annotate Transposable Elements)
-
-can not be download on Github but on SEANOE:  
+PiRATE (a Pipeline to Retrieve and Annotate Transposable Elements) can not be download on Github but on SEANOE:  
 
 http://doi.org/10.17882/51795
 
