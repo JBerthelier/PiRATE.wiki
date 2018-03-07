@@ -4,9 +4,9 @@ Welcome to the PiRATE wiki!
 
 PiRATE (a Pipeline to Retrieve and Annotate Transposable Elements) can not be download on Github but on SEANOE:  
 
-Each tools used by PiRATE are automated into a stand-alone Galaxy. This PiRATE-Galaxy can be used through a Virtual Machine.
-
 http://doi.org/10.17882/51795
+
+Each tools used by PiRATE are automated into a stand-alone Galaxy. This PiRATE-Galaxy can be used through a Virtual Machine.
 
 The tutorial is available here:
 
