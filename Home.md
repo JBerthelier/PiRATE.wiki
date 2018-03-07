@@ -8,7 +8,7 @@ Each tools used by PiRATE are automated into a stand-alone Galaxy. This PiRATE-G
 
 http://doi.org/10.17882/51795
 
-Thus, you only have to download the VM and run it with a Virtual Machine Monitor suh as Virtual Box: https://www.virtualbox.org/
+Thus, you only have to download the Virtual Machine and to run it with a Virtual Machine Monitor such as Virtual Box: https://www.virtualbox.org/
 
 The PiRATE tutorial is available here:
 
