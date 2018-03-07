@@ -22,36 +22,35 @@ PiRATE notably integrate:
 
 **Approach 1: Similarity-based**
 
-- RepeatMasker www.repeatmasker.org/ (Smit et al. 1996)
-
-- TE-HMMER
+  - RepeatMasker www.repeatmasker.org/ (Smit et al. 1996)
+  - TE-HMMER
 
 **Approach 2: Structural-based**
 
-- LTRharvest http://www.zbh.uni-hamburg.de/?id=206 (Ellinghaus et al., 2008)
-- MGEScan-nonLTR http://mgescan.readthedocs.io/en/latest/nonltr.html (Rho and Tang, 2009)
--  Helsearch http://omictools.com/helsearch-tool (Yang and Bennetzen, 2009)
--  MITE-Hunter http://target.iplantcollaborative.org/mite_hunter.html (Han and Wessler, 2010)
--  SINEfinder http://www.plantcell.org/content/23/9/3117 (Wenke et al., 2011)
+  - LTRharvest http://www.zbh.uni-hamburg.de/?id=206 (Ellinghaus et al., 2008)
+  - MGEScan-nonLTR http://mgescan.readthedocs.io/en/latest/nonltr.html (Rho and Tang, 2009)
+  -  Helsearch http://omictools.com/helsearch-tool (Yang and Bennetzen, 2009)
+  -  MITE-Hunter http://target.iplantcollaborative.org/mite_hunter.html (Han and Wessler, 2010)
+  -  SINEfinder http://www.plantcell.org/content/23/9/3117 (Wenke et al., 2011)
 
 **Approach 3: Repetitiveness-based**
 
-- TEdenovo https://urgi.versailles.inra.fr/Tools/REPET (Flutre et al., 2011)
-- RepeatScout https://bix.ucsd.edu/repeatscout/ (Price et al., 2005)
+  - TEdenovo https://urgi.versailles.inra.fr/Tools/REPET (Flutre et al., 2011)
+  - RepeatScout https://bix.ucsd.edu/repeatscout/ (Price et al., 2005)
 
 **Approach 4: Build repeated elements**
 
-- RepeatExplorer http://repeatexplorer.umbr.cas.cz/ (Novak et al., 2013)
-- dnaPipeTE https://lbbe.univ-lyon1.fr/-dnaPipeTE-.html (Goubert et al., 2015)
-- RepARK https://github.com/PhKoch/RepARK (Koch et al., 2014)
+  - RepeatExplorer http://repeatexplorer.umbr.cas.cz/ (Novak et al., 2013)
+  - dnaPipeTE https://lbbe.univ-lyon1.fr/-dnaPipeTE-.html (Goubert et al., 2015)
+  - RepARK https://github.com/PhKoch/RepARK (Koch et al., 2014)
 
 **II) TE Classification**
 
-- PASTEC https://urgi.versailles.inra.fr/Tools/PASTEClassifier (Hoede et al., 2014)
+  - PASTEC https://urgi.versailles.inra.fr/Tools/PASTEClassifier (Hoede et al., 2014)
 
 **III) TE annotation**
 
--TEannot https://urgi.versailles.inra.fr/Tools/REPET
+  - TEannot https://urgi.versailles.inra.fr/Tools/REPET
 
 ***
 
