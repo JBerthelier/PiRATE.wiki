@@ -10,7 +10,7 @@ I) TE detection
 
    Approach 1: Similarity-based
 
-     • RepeatMasker ![](www.repeatmasker.org/) (Smit et al. 1996)
+RepeatMasker ![](www.repeatmasker.org/) (Smit et al. 1996)
      
      • TE-HMMER 
 
