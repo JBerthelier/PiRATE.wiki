@@ -10,13 +10,13 @@ I) TE detection
 
    Approach 1: Similarity-based
 
-     • RepeatMasker [www.repeatmasker.org/](www.repeatmasker.org/) (Smit et al. 1996)
+     • RepeatMasker ![](www.repeatmasker.org/) (Smit et al. 1996)
      
      • TE-HMMER 
 
    Approach 2: Structural-based 
 
-     •	LTRharvest [http://www.zbh.uni-hamburg.de/?id=206](http://www.zbh.uni-hamburg.de/?id=206) (Ellinghaus et al., 2008)
+     •	LTRharvest  (Ellinghaus et al., 2008)
      •
      •
      •
