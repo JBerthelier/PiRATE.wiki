@@ -1,6 +1,6 @@
 Welcome to the PiRATE wiki!
 
-                         ![](http://www.seanoe.org/data/00406/51795/thumbnail.gif)
+![](http://www.seanoe.org/data/00406/51795/thumbnail.gif)
 
 PiRATE (a Pipeline to Retrieve and Annotate Transposable Elements)
 
