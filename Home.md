@@ -18,14 +18,15 @@ http://archimer.ifremer.fr/doc/00412/52373/
 
 PiRATE notably integrate: 
 
-**I) TE DETECTION**
+ 
+**STEP I) TE DETECTION**
 
-**Approach 1: Similarity-based**
+**_Approach 1: Similarity-based_**
 
   - RepeatMasker www.repeatmasker.org/ (Smit et al. 1996)
   - TE-HMMER
 
-**Approach 2: Structural-based**
+**_Approach 2: Structural-based_**
 
   - LTRharvest http://www.zbh.uni-hamburg.de/?id=206 (Ellinghaus et al., 2008)
   - MGEScan-nonLTR http://mgescan.readthedocs.io/en/latest/nonltr.html (Rho and Tang, 2009)
@@ -33,22 +34,24 @@ PiRATE notably integrate:
   -  MITE-Hunter http://target.iplantcollaborative.org/mite_hunter.html (Han and Wessler, 2010)
   -  SINEfinder http://www.plantcell.org/content/23/9/3117 (Wenke et al., 2011)
 
-**Approach 3: Repetitiveness-based**
+**_Approach 3: Repetitiveness-based_**
 
   - TEdenovo https://urgi.versailles.inra.fr/Tools/REPET (Flutre et al., 2011)
   - RepeatScout https://bix.ucsd.edu/repeatscout/ (Price et al., 2005)
 
-**Approach 4: Build repeated elements**
+**_Approach 4: Build repeated elements_**
 
   - RepeatExplorer http://repeatexplorer.umbr.cas.cz/ (Novak et al., 2013)
   - dnaPipeTE https://lbbe.univ-lyon1.fr/-dnaPipeTE-.html (Goubert et al., 2015)
   - RepARK https://github.com/PhKoch/RepARK (Koch et al., 2014)
 
-**II) TE Classification**
+ 
+**STEP II) TE Classification**
 
   - PASTEC https://urgi.versailles.inra.fr/Tools/PASTEClassifier (Hoede et al., 2014)
 
-**III) TE annotation**
+ 
+**STEP III) TE annotation**
 
   - TEannot https://urgi.versailles.inra.fr/Tools/REPET
 
