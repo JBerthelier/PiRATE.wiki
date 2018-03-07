@@ -17,7 +17,7 @@ http://archimer.ifremer.fr/doc/00412/52373/
  
 ***
 
-Why PiRATE ?
+**Why PiRATE ?**
 
 To date, genome assembly of non-model organisms is usually not at chromosomal level and is higly fragmented. This fragmentation is recognized to be, in part, the result of a bad assembly of the transposable elements (TEs) copies, increasing the difficulty to detect and annotate them.
 
