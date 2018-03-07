@@ -4,6 +4,33 @@
 
 PiRATE (a Pipeline to Retrieve and Annotate Transposable Elements) can not be download on Github but on SEANOE (Sea scientific open data publication).  
 
+PiRATE notably integrate: 
+
+I) TE detection
+
+   Approach 1: Similarity-based
+
+     • RepeatMasker [www.repeatmasker.org/](www.repeatmasker.org/) (Smit et al. 1996)
+     
+     • TE-HMMER 
+
+   Approach 2: Structural-based 
+
+     •	LTRharvest [http://www.zbh.uni-hamburg.de/?id=206](http://www.zbh.uni-hamburg.de/?id=206) (Ellinghaus et al., 2008)
+     •
+     •
+     •
+     •
+     •
+     •
+     •
+
+Repetitiveness-based
+
+
+
+RepeatMasker (www.repeatmasker.org/), TE-HMMER, LTRharvest (http://www.zbh.uni-hamburg.de/?id=206), MGEScan-nonLTR (http://mgescan.readthedocs.io/en/latest/nonltr.html), Helsearch (http://omictools.com/helsearch-tool), MITE-Hunter (http://target.iplantcollaborative.org/mite_hunter.html), SINEfinder (http://www.plantcell.org/content/23/9/3117), TEdenovo (REPET, https://urgi.versailles.inra.fr/Tools/REPET), RepeatScout (https://bix.ucsd.edu/repeatscout/), 
+
 Each tools used by PiRATE are automated into a stand-alone Galaxy. This PiRATE-Galaxy can be used through a Virtual Machine.
 
 http://doi.org/10.17882/51795
