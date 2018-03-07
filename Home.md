@@ -45,11 +45,11 @@ PiRATE notably integrate:
 - dnaPipeTE https://lbbe.univ-lyon1.fr/-dnaPipeTE-.html (Goubert et al., 2015)
 - RepARK https://github.com/PhKoch/RepARK (Koch et al., 2014)
 
-II) TE Classification
+**II) TE Classification**
 
 - PASTEC https://urgi.versailles.inra.fr/Tools/PASTEClassifier (Hoede et al., 2014)
 
-III) TE annotation
+**III) TE annotation**
 
 -TEannot https://urgi.versailles.inra.fr/Tools/REPET
 
