@@ -16,6 +16,12 @@ http://archimer.ifremer.fr/doc/00412/52373/
 
 ***
 
+![](https://github.com/JBerthelier/PiRATE/blob/master/PiRATE_Pipeline_Figure.png?raw=true)
+
+
+***
+
+
 PiRATE notably integrate: 
 
  
